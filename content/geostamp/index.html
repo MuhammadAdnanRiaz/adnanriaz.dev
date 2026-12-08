@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoStamp — GPS Map Camera for Android</title>
+<meta name="description" content="Stamp street address, map, GPS coordinates, date and time onto your photos. Works offline. Free on Google Play.">
+<link rel="canonical" href="https://www.adnanriaz.dev/geostamp/">
+<meta property="og:title" content="GeoStamp — GPS Map Camera for Android">
+<meta property="og:description" content="Stamp street address, map, GPS coordinates, date and time onto your photos. Works offline. Free on Google Play.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.adnanriaz.dev/geostamp/">
+<meta property="og:image" content="https://www.adnanriaz.dev/geostamp/assets/og-image.png">
+<meta name="theme-color" content="#0E1116">
+<link rel="icon" href="/geostamp/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E1116}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.85}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details[open] .faq-plus{transform:rotate(45deg)}
+@media (max-width:640px){.hero-phone{transform:rotate(-3deg)!important;width:260px!important}.hero-phone2{display:none}.hero-art{min-height:560px!important}}
+</style>
+</head>
+<body>
+<div style="background:#0E1116;color:#F6F7F9;font-family:Inter,system-ui,sans-serif;min-height:100vh">
+
+  <header style="max-width:1200px;margin:0 auto;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <a href="/geostamp" style="display:flex;align-items:center;gap:10px" aria-label="GeoStamp home">
+      <span style="width:36px;height:36px;border-radius:10px;background:#FF6A2B;display:flex;align-items:center;justify-content:center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 2c-3.3 0-6 2.7-6 6 0 4.5 6 10 6 10s6-5.5 6-10c0-3.3-2.7-6-6-6z"/><circle cx="12" cy="8" r="2"/><path d="M5 22h14"/></svg>
+      </span>
+      <span style="font-size:18px;font-weight:700">GeoStamp</span>
+    </a>
+    <nav aria-label="Main" style="display:flex;align-items:center;gap:28px;flex-wrap:wrap;font-size:15px;font-weight:500;color:#B7BEC9">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="{{PLAY_STORE_URL}}" style="height:44px;padding:0 18px;border-radius:12px;background:#FF6A2B;color:#0E1116;font-weight:700;display:flex;align-items:center">Get the app</a>
+    </nav>
+  </header>
+
+  <section style="max-width:1200px;margin:0 auto;padding:48px 24px 72px;display:flex;flex-wrap:wrap;align-items:center;gap:56px">
+    <div style="flex:1 1 460px;min-width:0">
+      <div style="display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 14px;border-radius:16px;background:#171B22;border:1px solid #2A3140;font-size:13px;font-weight:600;color:#B7BEC9">
+        <span style="width:8px;height:8px;border-radius:4px;background:#22C55E"></span>GPS map camera for Android
+      </div>
+      <h1 style="margin:22px 0 0;font-size:clamp(40px,6vw,68px);line-height:1.04;font-weight:800;letter-spacing:-.035em">Proof of where and when, <span style="color:#FF6A2B">on every photo.</span></h1>
+      <p style="margin:22px 0 0;font-size:19px;line-height:30px;color:#B7BEC9;max-width:540px">GeoStamp stamps the street address, map, GPS coordinates, date and time onto your photos the moment you shoot. Made for site work, property listings, field surveys and anyone who needs photos people can trust.</p>
+      <div style="margin-top:32px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+        <a href="{{PLAY_STORE_URL}}" aria-label="Get it on Google Play" style="height:60px;padding:0 22px 0 18px;border-radius:14px;background:#F6F7F9;color:#0E1116;display:flex;align-items:center;gap:12px">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="#0E1116" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14.5-8.5a1 1 0 0 0 0-1.72L6.5 2.64A1 1 0 0 0 5 3.5z"/></svg>
+          <span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:11px;font-weight:600;letter-spacing:.06em">GET IT ON</span><span style="font-size:20px;font-weight:700">Google Play</span></span>
+        </a>
+        <span style="font-size:14px;color:#8B93A1;line-height:20px">Free to download<br>No account needed</span>
+      </div>
+      <div style="margin-top:36px;display:flex;gap:24px;flex-wrap:wrap;font-size:14px;color:#D6DAE1">
+        <span style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF6A2B" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Works offline</span>
+        <span style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF6A2B" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Editable street address</span>
+        <span style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF6A2B" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No ads on the camera</span>
+      </div>
+    </div>
+    <div class="hero-art" style="flex:1 1 420px;min-width:0;display:flex;justify-content:center;position:relative;min-height:600px">
+      <div aria-hidden="true" style="position:absolute;inset:40px 20px 20px;border-radius:40px;background:#FF6A2B;opacity:.10"></div>
+      <div class="hero-phone" style="position:relative;width:290px;border-radius:46px;border:10px solid #000;background:#000;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55);transform:translateX(-60px) rotate(-4deg);z-index:2">
+        <img src="/geostamp/assets/camera.png" alt="GeoStamp camera with a live stamp showing address, map, coordinates and time" style="display:block;width:100%">
+      </div>
+      <div class="hero-phone2" style="position:absolute;right:10px;top:70px;width:240px;border-radius:40px;border:9px solid #000;background:#000;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5);transform:rotate(5deg);z-index:1">
+        <img src="/geostamp/assets/gallery.png" alt="Gallery of stamped photos" style="display:block;width:100%">
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Who uses GeoStamp" style="border-top:1px solid #1F2430;border-bottom:1px solid #1F2430;background:#12161C">
+    <div style="max-width:1200px;margin:0 auto;padding:22px 24px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:center;font-size:15px;font-weight:600;color:#8B93A1">
+      <span>Construction sites</span><span style="color:#FF6A2B">·</span><span>Property listings</span><span style="color:#FF6A2B">·</span><span>Field surveys</span><span style="color:#FF6A2B">·</span><span>Inspections</span><span style="color:#FF6A2B">·</span><span>Delivery proof</span><span style="color:#FF6A2B">·</span><span>Travel</span>
+    </div>
+  </section>
+
+  <section style="max-width:1200px;margin:0 auto;padding:96px 24px;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+    <div style="flex:1 1 520px;min-width:0;position:relative;border-radius:24px;overflow:hidden;background:#56677A;min-height:440px">
+      <svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%"><rect width="600" height="260" fill="#7E9BB8"/><rect x="170" y="70" width="190" height="230" fill="#56606D"/><path d="M190 120h150M190 170h150M190 220h150M265 70v230" stroke="#3E4652" stroke-width="3"/><rect x="380" y="140" width="170" height="160" fill="#4C5560"/><path d="M460 30v270M460 46h110M460 46l80 40" stroke="#E0A23A" stroke-width="6"/><rect y="300" width="600" height="140" fill="#6B6253"/><rect x="60" y="250" width="90" height="56" rx="5" fill="#C98B2C"/></svg>
+      <div style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;gap:14px;padding:14px;border-radius:18px;background:rgba(14,17,22,.86)">
+        <div style="width:110px;height:110px;flex:none;border-radius:10px;background:#E8E6DF;position:relative;overflow:hidden">
+          <svg width="110" height="110" viewBox="0 0 88 88" aria-hidden="true"><rect x="52" width="36" height="34" fill="#CDE3C4"/><path d="M0 30h88M0 62h88M26 0v88M62 0v88" stroke="#FFFFFF" stroke-width="6"/><path d="M0 30h88M26 0v88" stroke="#F4C46A" stroke-width="3"/><path d="M44 34c-5 0-9 4-9 9 0 7 9 15 9 15s9-8 9-15c0-5-4-9-9-9z" fill="#FF6A2B"/><circle cx="44" cy="43" r="3.2" fill="#FFFFFF"/></svg>
+          <span style="position:absolute;left:6px;top:6px;width:22px;height:22px;border-radius:11px;background:#FF6A2B;color:#0E1116;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center">1</span>
+        </div>
+        <div style="min-width:0;display:flex;flex-direction:column;gap:5px">
+          <div style="font-size:17px;font-weight:700;display:flex;align-items:center;gap:8px"><span style="width:22px;height:22px;border-radius:11px;background:#FF6A2B;color:#0E1116;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none">2</span>Plot 21, Jinnah Avenue, Blue Area</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:14px;display:flex;align-items:center;gap:8px"><span style="width:22px;height:22px;border-radius:11px;background:#FF6A2B;color:#0E1116;font-family:Inter,sans-serif;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none">3</span>Lat 33.7106° N  Long 73.0567° E</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:14px;display:flex;align-items:center;gap:8px"><span style="width:22px;height:22px;border-radius:11px;background:#FF6A2B;color:#0E1116;font-family:Inter,sans-serif;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none">4</span>Sun 06/12/2026 05:19 PM GMT+5</div>
+          <div style="font-size:13px;color:#D6DAE1;display:flex;align-items:center;gap:8px"><span style="width:22px;height:22px;border-radius:11px;background:#FF6A2B;color:#0E1116;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none">5</span>Alt 540 m · 18 °C · Wind 9 km/h · NE 42°</div>
+        </div>
+      </div>
+    </div>
+    <div style="flex:1 1 400px;min-width:0">
+      <div style="font-size:13px;font-weight:700;letter-spacing:.12em;color:#FF6A2B">ANATOMY OF A STAMP</div>
+      <h2 style="margin:12px 0 0;font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.025em">Everything a client, inspector or buyer will ask.</h2>
+      <ol style="margin:28px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:18px">
+        <li style="display:flex;gap:14px"><span style="font-family:'JetBrains Mono',monospace;color:#FF6A2B;font-weight:600">01</span><span><strong style="font-weight:600">Map with pin.</strong> <span style="color:#B7BEC9">Normal, satellite, terrain or hybrid.</span></span></li>
+        <li style="display:flex;gap:14px"><span style="font-family:'JetBrains Mono',monospace;color:#FF6A2B;font-weight:600">02</span><span><strong style="font-weight:600">The real street address.</strong> <span style="color:#B7BEC9">Most specific line first. Wrong? Tap and correct it.</span></span></li>
+        <li style="display:flex;gap:14px"><span style="font-family:'JetBrains Mono',monospace;color:#FF6A2B;font-weight:600">03</span><span><strong style="font-weight:600">GPS coordinates.</strong> <span style="color:#B7BEC9">Decimal or degrees-minutes-seconds, with accuracy.</span></span></li>
+        <li style="display:flex;gap:14px"><span style="font-family:'JetBrains Mono',monospace;color:#FF6A2B;font-weight:600">04</span><span><strong style="font-weight:600">Date, time and time zone.</strong> <span style="color:#B7BEC9">Eight formats, 12 or 24 hour.</span></span></li>
+        <li style="display:flex;gap:14px"><span style="font-family:'JetBrains Mono',monospace;color:#FF6A2B;font-weight:600">05</span><span><strong style="font-weight:600">Site conditions.</strong> <span style="color:#B7BEC9">Altitude, temperature, wind, humidity, compass heading.</span></span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="features" style="background:#F6F7F9;color:#0E1116">
+    <div style="max-width:1200px;margin:0 auto;padding:96px 24px">
+      <div style="font-size:13px;font-weight:700;letter-spacing:.12em;color:#C2410C">FEATURES</div>
+      <h2 style="margin:12px 0 0;font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.025em;max-width:720px">A camera built like a field instrument.</h2>
+      <div style="margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px">
+        <div style="background:#FFFFFF;border:1px solid #DDE1E7;border-radius:20px;padding:28px">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+          <h3 style="margin:16px 0 0;font-size:19px;font-weight:700">What you see is what saves</h3>
+          <p style="margin:8px 0 0;font-size:15px;line-height:23px;color:#5B6472">The live stamp on the viewfinder is drawn by the same engine as the saved photo. No surprises after you shoot.</p>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #DDE1E7;border-radius:20px;padding:28px">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>
+          <h3 style="margin:16px 0 0;font-size:19px;font-weight:700">Fast, honest GPS</h3>
+          <p style="margin:8px 0 0;font-size:15px;line-height:23px;color:#5B6472">Location appears instantly, then sharpens. A colour chip shows accuracy in metres, so you know when the fix is good.</p>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #DDE1E7;border-radius:20px;padding:28px">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 5.2-2.8M19 13a10 10 0 0 0-2-1.5M2 8.8a15 15 0 0 1 4.2-2.6M22 8.8a15 15 0 0 0-11-3.7M12 20h.01"/></svg>
+          <h3 style="margin:16px 0 0;font-size:19px;font-weight:700">Works without internet</h3>
+          <p style="margin:8px 0 0;font-size:15px;line-height:23px;color:#5B6472">Coordinates, time and sensors stamp offline. Address, map and weather fill in when you're back online.</p>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #DDE1E7;border-radius:20px;padding:28px">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="12" width="18" height="9" rx="2"/><path d="M6 16h7M6 18.5h4"/><path d="M12 2c-2.2 0-4 1.8-4 4 0 3 4 6 4 6s4-3 4-6c0-2.2-1.8-4-4-4z"/></svg>
+          <h3 style="margin:16px 0 0;font-size:19px;font-weight:700">Six stamp templates</h3>
+          <p style="margin:8px 0 0;font-size:15px;line-height:23px;color:#5B6472">Classic, Advanced, Minimal, Compass, Date &amp; time and Report card. Turn any field on or off, change colour and opacity.</p>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #DDE1E7;border-radius:20px;padding:28px">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 20V9"/></svg>
+          <h3 style="margin:16px 0 0;font-size:19px;font-weight:700">GPS in the file, too</h3>
+          <p style="margin:8px 0 0;font-size:15px;line-height:23px;color:#5B6472">Every photo also carries GPS and time in its EXIF data, so maps and photo apps place it correctly.</p>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #DDE1E7;border-radius:20px;padding:28px">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <h3 style="margin:16px 0 0;font-size:19px;font-weight:700">Private by design</h3>
+          <p style="margin:8px 0 0;font-size:15px;line-height:23px;color:#5B6472">No account. Photos stay on your phone. Location is used only while the app is open, never in the background.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" style="max-width:1200px;margin:0 auto;padding:96px 24px">
+    <div style="font-size:13px;font-weight:700;letter-spacing:.12em;color:#FF6A2B">HOW IT WORKS</div>
+    <h2 style="margin:12px 0 0;font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.025em">Three taps from site to proof.</h2>
+    <div style="margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px">
+      <div>
+        <div style="border-radius:28px;background:#171B22;padding:28px 28px 0;overflow:hidden;height:420px;display:flex;justify-content:center">
+          <img src="/geostamp/assets/template-picker.png" alt="Template picker with six stamp styles" style="width:240px;border-radius:24px 24px 0 0;display:block;align-self:flex-start">
+        </div>
+        <h3 style="margin:20px 0 0;font-size:20px;font-weight:700"><span style="font-family:'JetBrains Mono',monospace;color:#FF6A2B">1</span>  Pick a stamp</h3>
+        <p style="margin:8px 0 0;font-size:15px;line-height:23px;color:#B7BEC9">Choose a template and the fields you need. GeoStamp remembers it for next time.</p>
+      </div>
+      <div>
+        <div style="border-radius:28px;background:#171B22;padding:28px 28px 0;overflow:hidden;height:420px;display:flex;justify-content:center">
+          <img src="/geostamp/assets/camera.png" alt="Camera with live stamp" style="width:240px;border-radius:24px 24px 0 0;display:block;align-self:flex-start">
+        </div>
+        <h3 style="margin:20px 0 0;font-size:20px;font-weight:700"><span style="font-family:'JetBrains Mono',monospace;color:#FF6A2B">2</span>  Shoot</h3>
+        <p style="margin:8px 0 0;font-size:15px;line-height:23px;color:#B7BEC9">Wait for the green GPS chip, then take the photo. The stamp is burned in at full resolution.</p>
+      </div>
+      <div>
+        <div style="border-radius:28px;background:#171B22;padding:28px 28px 0;overflow:hidden;height:420px;display:flex;justify-content:center">
+          <img src="/geostamp/assets/capture-review.png" alt="Capture review with note, hashtag and share" style="width:240px;border-radius:24px 24px 0 0;display:block;align-self:flex-start">
+        </div>
+        <h3 style="margin:20px 0 0;font-size:20px;font-weight:700"><span style="font-family:'JetBrains Mono',monospace;color:#FF6A2B">3</span>  Note and share</h3>
+        <p style="margin:8px 0 0;font-size:15px;line-height:23px;color:#B7BEC9">Add a note or hashtag, fix the address if needed, and share straight to WhatsApp, email or Drive.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" style="background:#12161C;border-top:1px solid #1F2430">
+    <div style="max-width:1200px;margin:0 auto;padding:96px 24px">
+      <div style="text-align:center">
+        <div style="font-size:13px;font-weight:700;letter-spacing:.12em;color:#FF6A2B">PRICING</div>
+        <h2 style="margin:12px 0 0;font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.025em">Free to use. Pro when it's your job.</h2>
+        <p style="margin:14px auto 0;font-size:16px;line-height:24px;color:#B7BEC9;max-width:560px">Prices are shown in Google Play in your local currency. Pro comes as a yearly plan with a 3-day free trial, or a one-time lifetime purchase.</p>
+      </div>
+      <div style="margin:48px auto 0;max-width:860px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px">
+        <div style="border-radius:24px;background:#171B22;border:1px solid #2A3140;padding:32px">
+          <div style="font-size:20px;font-weight:700">Free</div>
+          <div style="margin-top:6px;font-size:14px;color:#8B93A1">Everything you need to stamp photos</div>
+          <ul style="margin:24px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:15px;color:#D6DAE1">
+            <li>✓ Address, map, coordinates, date and time</li>
+            <li>✓ Altitude, weather and compass</li>
+            <li>✓ 3 stamp templates</li>
+            <li>✓ Notes and hashtags</li>
+            <li>✓ Gallery with map view</li>
+            <li style="color:#8B93A1">Ads in the gallery only — never on the camera</li>
+          </ul>
+        </div>
+        <div style="border-radius:24px;background:#171B22;border:2px solid #FF6A2B;padding:32px;position:relative">
+          <span style="position:absolute;top:-13px;left:32px;font-size:11px;font-weight:800;letter-spacing:.08em;color:#0E1116;background:#FF6A2B;border-radius:8px;padding:4px 10px">PRO</span>
+          <div style="font-size:20px;font-weight:700">Pro</div>
+          <div style="margin-top:6px;font-size:14px;color:#8B93A1">For site, survey and property professionals</div>
+          <ul style="margin:24px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:15px;color:#D6DAE1">
+            <li>✓ Everything in Free, with no ads</li>
+            <li>✓ All 6 templates and custom colours</li>
+            <li>✓ Your company logo on every stamp</li>
+            <li>✓ Satellite, terrain and hybrid maps</li>
+            <li>✓ Keep originals and re-stamp later</li>
+            <li style="color:#8B93A1">Coming soon: video stamps, projects, PDF site reports</li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin:20px 0 0;text-align:center;font-size:14px;color:#8B93A1">Just want no ads? There's a one-time Remove Ads option too.</p>
+    </div>
+  </section>
+
+  <section id="faq" style="max-width:880px;margin:0 auto;padding:96px 24px">
+    <h2 style="margin:0;font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.025em;text-align:center">Questions</h2>
+    <div style="margin-top:40px;display:flex;flex-direction:column;gap:12px">
+      <details style="border-radius:16px;background:#171B22;padding:20px 24px">
+        <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:17px;font-weight:600">Does GeoStamp work without internet?<span class="faq-plus" style="color:#FF6A2B;font-size:24px;line-height:1">+</span></summary>
+        <p style="margin:12px 0 0;font-size:15px;line-height:24px;color:#B7BEC9">Yes. GPS coordinates, date, time, altitude and compass work fully offline. The street address, map tile and weather need a connection; if you're offline, GeoStamp saves the photo and fills them in later.</p>
+      </details>
+      <details style="border-radius:16px;background:#171B22;padding:20px 24px">
+        <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:17px;font-weight:600">The address is wrong. Can I fix it?<span class="faq-plus" style="color:#FF6A2B;font-size:24px;line-height:1">+</span></summary>
+        <p style="margin:12px 0 0;font-size:15px;line-height:24px;color:#B7BEC9">Yes. Tap the address before or after you shoot and edit any line. The coordinates always stay exactly as the GPS recorded them.</p>
+      </details>
+      <details style="border-radius:16px;background:#171B22;padding:20px 24px">
+        <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:17px;font-weight:600">Where are my photos stored?<span class="faq-plus" style="color:#FF6A2B;font-size:24px;line-height:1">+</span></summary>
+        <p style="margin:12px 0 0;font-size:15px;line-height:24px;color:#B7BEC9">On your phone, in Pictures/GeoStamp. We don't upload your photos anywhere. They appear in your normal gallery and Google Photos if you use it.</p>
+      </details>
+      <details style="border-radius:16px;background:#171B22;padding:20px 24px">
+        <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:17px;font-weight:600">Does it track my location in the background?<span class="faq-plus" style="color:#FF6A2B;font-size:24px;line-height:1">+</span></summary>
+        <p style="margin:12px 0 0;font-size:15px;line-height:24px;color:#B7BEC9">No. GeoStamp only uses location while the camera is open on your screen. It does not ask for background location permission.</p>
+      </details>
+      <details style="border-radius:16px;background:#171B22;padding:20px 24px">
+        <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:17px;font-weight:600">How do I cancel Pro?<span class="faq-plus" style="color:#FF6A2B;font-size:24px;line-height:1">+</span></summary>
+        <p style="margin:12px 0 0;font-size:15px;line-height:24px;color:#B7BEC9">Open Google Play → profile icon → Payments &amp; subscriptions → Subscriptions → GeoStamp → Cancel. Cancel before the 3-day trial ends and you won't be charged.</p>
+      </details>
+      <details style="border-radius:16px;background:#171B22;padding:20px 24px">
+        <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:17px;font-weight:600">Which phones are supported?<span class="faq-plus" style="color:#FF6A2B;font-size:24px;line-height:1">+</span></summary>
+        <p style="margin:12px 0 0;font-size:15px;line-height:24px;color:#B7BEC9">Android 8.0 and newer, with a camera and GPS. Barometric altitude and magnetic field need the matching sensors in your phone.</p>
+      </details>
+    </div>
+  </section>
+
+  <section style="max-width:1200px;margin:0 auto;padding:0 24px 96px">
+    <div style="border-radius:32px;background:#FF6A2B;color:#0E1116;padding:clamp(36px,6vw,72px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px">
+      <div style="flex:1 1 420px">
+        <h2 style="margin:0;font-size:clamp(30px,4.4vw,48px);line-height:1.05;font-weight:800;letter-spacing:-.03em">Your next site visit, stamped.</h2>
+        <p style="margin:14px 0 0;font-size:18px;line-height:27px;max-width:520px">Free on Google Play. Takes less than a minute to set up.</p>
+      </div>
+      <a href="{{PLAY_STORE_URL}}" aria-label="Get it on Google Play" style="height:64px;padding:0 26px 0 20px;border-radius:16px;background:#0E1116;color:#F6F7F9;display:flex;align-items:center;gap:12px">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="#FF6A2B" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14.5-8.5a1 1 0 0 0 0-1.72L6.5 2.64A1 1 0 0 0 5 3.5z"/></svg>
+        <span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:11px;font-weight:600;letter-spacing:.06em">GET IT ON</span><span style="font-size:21px;font-weight:700">Google Play</span></span>
+      </a>
+    </div>
+  </section>
+
+  <footer style="border-top:1px solid #1F2430">
+    <div style="max-width:1200px;margin:0 auto;padding:40px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;font-size:14px;color:#8B93A1">
+      <div>
+        <div style="font-size:16px;font-weight:700;color:#F6F7F9">GeoStamp</div>
+        <div style="margin-top:6px">© 2026 Muhammad Adnan Riaz. Made in Pakistan.</div>
+        <div style="margin-top:6px;font-size:12px">Google Play is a trademark of Google LLC. Weather data from MET Norway.</div>
+      </div>
+      <nav aria-label="Legal and support" style="display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-start">
+        <a href="/geostamp/privacy.html">Privacy policy</a>
+        <a href="/geostamp/terms.html">Terms of use</a>
+        <a href="/geostamp/delete-data.html">Delete your data</a>
+        <a href="/geostamp/support.html">Support</a>
+      </nav>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
